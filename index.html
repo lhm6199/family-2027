@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>제 3회 이씨네 가족 연말연시 모임</title><meta name="description" content="2027년 1월 1일(금)부터 2일(토)까지, 우리집. 새해를 맞이하며, 다 같이 식사해요!">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap');
+*{box-sizing:border-box}body{margin:0;color:#183e36;background:#fffcf4;font:16px/1.75 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all}header,section,footer{max-width:1120px;width:88%;margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:29px 0;position:relative;z-index:1}.paper{background:linear-gradient(#fffaf0 30%,#fff1d8 78%);position:relative;isolation:isolate;text-align:center;overflow:hidden}.paper:after{position:absolute;inset:0;content:'';pointer-events:none;background:url(grain.svg);opacity:.105}button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px}button{background:none;border:1px solid #b8bba6;border-radius:40px;padding:8px 18px;font-size:14px}button:hover{background:#f5ecd8}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.serif,h1,h2{font-family:'Gowun Batang','AppleMyungjo','Batang',serif;font-weight:700}.brand{display:flex;align-items:center;gap:11px;font-size:19px;letter-spacing:.08em}.seal{width:34px;height:34px;display:grid;place-items:center;background:#bb462e;border-radius:8px 7px 9px 6px;transform:rotate(-5deg)}.seal svg{width:28px;height:28px;stroke:#fff2d8;stroke-width:1.15}.edition{display:flex;align-items:center;justify-content:center;gap:21px;font-size:clamp(22px,1.8vw,29px);letter-spacing:.08em;color:#ad472e;margin-bottom:14px}.edition:before,.edition:after{content:'';width:68px;height:1px;background:#ca9c5e}h1{font-size:clamp(47px,5.3vw,90px);letter-spacing:-.055em;margin:clamp(20px,2.5vw,46px) auto 18px;line-height:1.3}.intro{font-size:clamp(17px,1.35vw,22px);letter-spacing:-.02em;color:#465a4c;margin:0;line-height:1.9}.date{font-size:clamp(19px,1.55vw,26px);margin:20px 0 0;letter-spacing:.01em}.date b{font-weight:400;color:#b96037;margin:0 11px}.art{display:block;width:100%;margin-top:-1vw;position:relative;z-index:-1}section{max-width:740px;padding:72px 0 64px}h2{font-size:34px;text-align:center;margin:0 0 35px;letter-spacing:-.04em}dl{border-top:1px solid #b7bfab;margin:0 0 34px}dl div{display:flex;padding:24px 8px;border-bottom:1px solid #dfdfd1;gap:20px}dt{display:flex;gap:12px;align-items:center;width:25%;flex-shrink:0;align-self:flex-start;font-weight:600}dt svg{color:#ad5536}dd{margin:0;font-size:18px}.save{background:#184c40;color:white;border-radius:40px;padding:14px 32px}.save:hover{background:#10372f}.center,footer{text-align:center}footer{padding:0 0 50px;color:#7e563a;font-size:18px}dialog{border:0;border-radius:20px;padding:28px;width:min(90vw,390px);color:#173f35;background:#fffcf4}dialog::backdrop{background:#132e2870}dialog h2{font-size:24px;margin-bottom:12px}dialog button{margin:5px}dialog p{white-space:pre-line;font-size:16px}#status{font-size:14px}
+@media(max-width:720px){header{padding:22px 0}.brand{font-size:16px;gap:8px}.seal{width:30px;height:30px}button{padding:7px 13px}.edition{font-size:20px;gap:15px;margin-bottom:18px}.edition:after,.edition:before{width:45px}h1{font-size:clamp(38px,11vw,58px);margin:clamp(32px,7vh,64px) 0 22px}h1 .occasion{display:block}.intro{font-size:clamp(15px,4.1vw,18px);padding:0 12px}.date{font-size:clamp(17px,4.9vw,21px);margin-top:18px}.date b{margin:0 6px}.art{width:166%;margin:28px 0 0 -33%}section{padding:45px 0}h2{font-size:28px;margin-bottom:24px}dl div{gap:8px;padding:20px 0}dt{gap:6px;width:23%}dd{font-size:16px}.save{width:100%}}
+
+.actions{display:flex;align-items:center;gap:10px}
+#motion{width:40px;height:40px;padding:0}
+#motion svg{fill:currentColor;stroke:none;width:16px;height:16px}
+#motion .play,#motion[aria-pressed="false"] .pause{display:none}
+#motion[aria-pressed="false"] .play{display:block}
+@media(max-width:480px){.actions{gap:7px}#motion{width:36px;height:36px}#share{gap:6px;padding:6px 11px}}
+@media(prefers-reduced-motion:reduce){#motion{display:none}}
+.program{padding-top:16px}
+.program h2{margin-bottom:6px}
+.program p{text-align:center;margin:0 auto 26px;color:#465a4c;text-wrap:balance}
+.program table{width:100%;border-collapse:collapse;margin-bottom:36px;border-top:1px solid #b7bfab;font-variant-numeric:tabular-nums;text-align:center}
+.program th,.program td{padding:16px 8px;border-bottom:1px solid #dfdfd1}
+.program thead th{font-size:14px;font-weight:600;color:#526555;background:#f9f3e6;padding-block:11px}
+.program th:nth-child(2){text-align:left}
+.program tbody th{font-size:18px;font-weight:500}
+.program td:first-child{color:#ad5536;font:20px Georgia,serif}
+.program td:last-child{white-space:nowrap}
+.mobile-label{display:none}
+#message{text-align:left;width:fit-content;max-width:100%;margin:16px auto;line-height:1.55}
+@media(max-width:600px){
+  .program{padding-top:8px}
+  .program p{max-width:18em;margin-bottom:20px}
+  .program thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .program table,.program tbody{display:block}
+  .program tr{display:grid;grid-template-columns:32px 1fr auto;column-gap:8px;align-items:center;text-align:left;padding:14px 4px;border-bottom:1px solid #dfdfd1}
+  .program th,.program td{border:0;padding:0}
+  .program tbody th{font-size:16px;font-weight:600}
+  .program td:first-child{grid-row:1/3;text-align:center}
+  .program td:nth-child(3){grid-area:1/3/3/4;font-size:15px}
+  .program td:last-child{grid-area:2/2;font-size:14px;color:#526555}
+  .mobile-label{display:inline}
+  #modal{padding:22px 16px}
+}
+.awards{padding:clamp(10px,2vw,24px) 0 clamp(38px,5vw,58px);text-align:center}
+.awards h2{font-size:clamp(22px,7.1vw,34px);margin-bottom:clamp(20px,3vw,30px)}
+.winners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(9px,3.5vw,40px);max-width:716px;margin:auto}
+.winners figure{margin:0}
+.award-round{display:flex;align-items:center;justify-content:center;gap:10px;color:#a3422b;font-size:clamp(18px,4.9vw,22px);line-height:1.4;margin-bottom:13px}
+.award-round svg{width:21px;height:28px;color:#ae7f36;stroke:none;fill:currentColor}
+.award-round svg:last-child{transform:scaleX(-1)}
+.portrait{position:relative;overflow:hidden;width:100%;aspect-ratio:4/5;border:1px solid #caac77;border-radius:4px;background:#f7edd8}
+.portrait::after{content:"";position:absolute;inset:5px;border:1px solid #fff9;border-radius:2px;pointer-events:none}
+.portrait img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.portrait .hyunmin{object-position:53% 34%;transform:scale(2.25);transform-origin:53% 34%}
+.portrait.mystery{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#28594b,#123e35 85%);color:#f1cf8c;font:clamp(50px,13vw,108px)/1 Georgia,serif}
+.mystery::after{border-color:#e0bd7880}
+.mystery span{position:relative}
+.mystery span::before,.mystery span::after{content:'✦';position:absolute;top:12%;left:-46%;font-size:.18em}
+.mystery span::after{top:65%;left:115%;font-size:.13em}
+.winners figcaption{margin-top:12px;line-height:1.5;font-size:clamp(21px,5.4vw,26px);letter-spacing:.1em;text-indent:.1em}
+.winners .teaser{display:block;margin-top:4px;font:400 clamp(14px,2vw,16px)/1.5 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.03em;text-indent:0;color:#7e563a;text-wrap:balance}
+@media(max-width:540px){
+  .award-round{gap:4px;white-space:nowrap;margin-bottom:10px;font-size:17px}
+  .award-round svg{width:16px;height:22px}
+  .portrait::after{inset:3px}
+  .winners figcaption{font-size:clamp(18px,5vw,21px);margin-top:9px}
+}
+</style></head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5h6m-3-3v6"/></symbol></svg>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+  <symbol id="laurel" viewBox="0 0 24 32">
+    <path d="M22 30Q6 24 7 9" fill="none" stroke="currentColor" stroke-width="1.3"/>
+    <path d="M7 12Q4 5 10 1Q12 7 7 12M7.5 17Q1 15 1 8Q7 10 7.5 17M8 18Q8 11 15 9Q14 16 8 18M12 24Q5 24 2 18Q9 18 12 24M12 23Q11 17 18 14Q17 20 12 23M19 29Q12 32 7 26Q14 24 19 29M18 28Q14 22 21 20Q22 24 18 28"/>
+  </symbol>
+</svg>
+<main><div class="paper"><header><div class="brand serif"><span class="seal"><svg viewBox="0 0 28 28"><path d="M3 16h22M5 19h18M9 22h10M7 16a7 7 0 0 1 14 0M14 4v2M5 8l2 2m16-2-2 2"/></svg></span>가족 초대장</div>
+<div class="actions">
+  <button id="motion" aria-label="배경 움직임" aria-pressed="true" title="배경 움직임 끄기">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M4 3h4v14H4zm8 0h4v14h-4z"/><path class="play" d="M5 2l13 8-13 8z"/></svg>
+  </button>
+  <button id="share"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.5 10.5l7-4m-7 7 7 4"/></svg>공유하기</button>
+</div></header>
+<h1><span class="edition">제 3회</span> 이씨네 가족 <span class="occasion">연말연시 모임</span></h1>
+<p class="intro">새해를 맞이하며, 다 같이 식사해요!</p>
+<p class="date serif">2027년 1월 1일 (금)<b>–</b>2일 (토)</p>
+<img class="art" src="dawn.svg" width="1600" height="540" style="height:auto" alt="소나무와 산 사이로 붉은 해가 떠오르고 학이 날아가는 풍경"></div>
+<section><h2>모임 안내</h2><dl><div><dt><svg><use href="#cal"/></svg>일정</dt><dd>2027년 1월 1일(금) ~ 2일(토)</dd></div>
+<div><dt><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>장소</dt><dd>우리집</dd></div></dl>
+<div class="program">
+  <h2 id="program-title">행사 순서</h2>
+  <p>총 2시간 5분</p>
+  <table aria-labelledby="program-title">
+    <thead><tr><th scope="col">순서</th><th scope="col">프로그램</th><th scope="col">소요 시간</th><th scope="col">예시 시간</th></tr></thead>
+    <tbody>
+    <tr><td>1</td><th scope="row">개회사 및 신년 건배</th><td>5분</td><td><span class="mobile-label" aria-hidden="true">예시 시간 </span>18:00~18:05</td></tr>
+    <tr><td>2</td><th scope="row">만찬 및 환담</th><td>40분</td><td><span class="mobile-label" aria-hidden="true">예시 시간 </span>18:05~18:45</td></tr>
+    <tr><td>3</td><th scope="row">한 해를 돌아보며</th><td>40분</td><td><span class="mobile-label" aria-hidden="true">예시 시간 </span>18:45~19:25</td></tr>
+    <tr><td>4</td><th scope="row">2026 올해의 인물상</th><td>15분</td><td><span class="mobile-label" aria-hidden="true">예시 시간 </span>19:25~19:40</td></tr>
+    <tr><td>5</td><th scope="row">2027년 각자의 목표 나누기</th><td>15분</td><td><span class="mobile-label" aria-hidden="true">예시 시간 </span>19:40~19:55</td></tr>
+    <tr><td>6</td><th scope="row">폐회식</th><td>10분</td><td><span class="mobile-label" aria-hidden="true">예시 시간 </span>19:55~20:05</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="awards" role="region" aria-labelledby="awards-title">
+  <h2 id="awards-title">올해의 인물상 역대 수상자</h2>
+  <div class="winners">
+    <figure>
+      <div class="award-round serif"><svg aria-hidden="true"><use href="#laurel"/></svg>1회<svg aria-hidden="true"><use href="#laurel"/></svg></div>
+      <div class="portrait"><img src="king_cy.jpeg" alt="이채윤" loading="lazy"></div>
+      <figcaption class="serif">이채윤</figcaption>
+    </figure>
+    <figure>
+      <div class="award-round serif"><svg aria-hidden="true"><use href="#laurel"/></svg>2회<svg aria-hidden="true"><use href="#laurel"/></svg></div>
+      <div class="portrait"><img class="hyunmin" src="king_hm.jpeg" alt="이현민" loading="lazy"></div>
+      <figcaption class="serif">이현민</figcaption>
+    </figure>
+    <figure>
+      <div class="award-round serif"><svg aria-hidden="true"><use href="#laurel"/></svg>3회<svg aria-hidden="true"><use href="#laurel"/></svg></div>
+      <div class="portrait mystery" aria-hidden="true"><span>?</span></div>
+      <figcaption class="serif">?? <span class="teaser">(과연 영광의 주인공은?)</span></figcaption>
+    </figure>
+  </div>
+</div>
+<div class="center"><a class="save" download="family-2027.ics" href="family-2027.ics"><svg><use href="#cal"/></svg>내 캘린더에 추가</a></div></section></main>
+<footer class="serif">다들 배 비우고 오세요!</footer>
+<dialog id="modal" class="center"><h2>초대장 공유</h2><p id="message">제 3회 이씨네 가족 연말연시 모임
+2027년 1월 1일(금) ~ 2일(토) · 우리집
+
+새해를 맞이하며, 다 같이 식사해요!
+다들 배 비우고 오세요!
+
+행사 순서 (총 2시간 5분)
+시간은 참고만 해 주세요.
+
+1. 개회사 및 신년 건배 (5분)
+18:00~18:05
+
+2. 만찬 및 환담 (40분)
+18:05~18:45
+
+3. 한 해를 돌아보며 (40분)
+18:45~19:25
+
+4. 2026 올해의 인물상 (15분)
+19:25~19:40
+
+5. 2027년 각자의 목표 나누기 (15분)
+19:40~19:55
+
+6. 폐회식 (10분)
+19:55~20:05</p><button id="copy">내용 복사</button><button id="close">닫기</button><div id="status" role="status"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),msg=$("message").textContent;
+const motion=$('motion'),art=document.querySelector('.art');
+const sky=art.getAttribute('src');
+motion.onclick=()=>{
+  const active=motion.getAttribute('aria-pressed')!=='true';
+  motion.setAttribute('aria-pressed',String(active));
+  motion.title=active?'배경 움직임 끄기':'배경 움직임 켜기';
+  art.src=active?sky:sky+'#still';
+};
+$('share').onclick=async()=>{if(navigator.share)try{await navigator.share({text:msg});return}catch(e){if(e.name==='AbortError')return}$('status').textContent='';$('modal').showModal()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg);$('status').textContent='복사했어요.'}catch{window.getSelection().selectAllChildren($('message'));$('status').textContent='선택한 내용을 복사해 주세요.'}};
+$('close').onclick=()=>$('modal').close();
+</script></body></html>

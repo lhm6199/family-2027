@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Family//2027//KO
+BEGIN:VEVENT
+UID:20270101-family-hm@family-sunrise-2027-hm
+DTSTAMP:20261218T091331Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270103
+SUMMARY:제 3회 이씨네 가족 연말연시 모임
+SEQUENCE:3
+LOCATION:우리집
+DESCRIPTION:행사 순서 (총 2시간 5분)\n시간은 참고만 해 주
+ 세요.\n\n1. 개회사 및 신년 건배 (5분)\n18:00~18:05\n\n2. 만찬
+  및 환담 (40분)\n18:05~18:45\n\n3. 한 해를 돌아보며 (40분)\n18
+ :45~19:25\n\n4. 2026 올해의 인물상 (15분)\n19:25~19:40\n\n5. 2027
+ 년 각자의 목표 나누기 (15분)\n19:40~19:55\n\n6. 폐회식 (10분
+ )\n19:55~20:05
+END:VEVENT
+END:VCALENDAR
